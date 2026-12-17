@@ -3,9 +3,9 @@
 int main() {
     int score;
     std::string grade;
+    std::cout << "Enter score end with 0: ";
+    std::cin >> score;
     do {
-        std::cout << "Enter score end with 0: ";
-        std::cin >> score;
         if (score >= 80) {
             grade = "A";
         }
@@ -31,6 +31,8 @@ int main() {
             grade = "F";
         }
         std::cout << "score = " << score << " grade = " << grade << std::endl;
+        std::cout << "Enter score end with 0: ";
+        std::cin >> score;
     }
     while (score != 0);
     std::cout << "Goodbye" << std::endl;
